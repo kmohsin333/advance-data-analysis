@@ -35,6 +35,11 @@ Options:
 
 Python is the general-purpose language: file handling, validation, cleaning, decoding, correlation, reporting and logging. SQL is the data-analysis language: filtering, grouping, aggregation and ranking. They are linked at run time through Python's built-in `sqlite3` DB-API using an in-memory database.
 
+## Version control
+
+Repository: https://github.com/kmohsin333/advance-data-analysis
+Commit: 756c8e6 — "Unit 24 advanced data analysis submission: road collision analyser, reports and evidence"
+
 ## Tests
 
 All 18 tests pass against the real data. Run them with `python -m unittest test_tool -v`. The test report and actual results are in `03-solution-development.docx`.

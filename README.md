@@ -27,6 +27,10 @@ Licence: Open Government Licence v3.0
 - `analysis_report.txt`, `analysis_results.csv`, `summary.json`, `analysis.log` — generated outputs.
 - `figure1_console_report.png`, `figure2_summary_json.png` — annotated screenshots.
 
+## Version control
+
+The complete code base is committed at https://github.com/kmohsin333/advance-data-analysis (commit `756c8e6`).
+
 ## Run
 
 Keep the code and `stats19_2024.csv` together, then run:
