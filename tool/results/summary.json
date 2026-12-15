@@ -1,0 +1,360 @@
+{
+  "generated": "2026-12-13",
+  "source": "DfT STATS19 road collisions 2024, data.gov.uk, Open Government Licence",
+  "inputs": [
+    "D:\\Unit24-Data-Analysis\\Annexe A\\stats19_2024.csv"
+  ],
+  "data_quality": {
+    "rows_read": 100927,
+    "rows_accepted": 100927,
+    "exact_duplicates_removed": 0,
+    "duplicate_indexes_removed": 0,
+    "invalid_dates": 0,
+    "invalid_times": 0,
+    "imputed_speed_limit": 3,
+    "imputed_casualties": 0,
+    "imputed_vehicles": 0,
+    "unknown_categories": 6,
+    "speed_outliers_flagged": 0
+  },
+  "descriptive_statistics": {
+    "collisions": 100927,
+    "mean_casualties": 1.271,
+    "mean_severity_code": 2.737,
+    "mean_speed_limit": 35.88,
+    "first_date": "2024-01-01",
+    "last_date": "2024-12-31",
+    "speed_outliers": 0
+  },
+  "severity_totals": [
+    {
+      "severity": "Fatal",
+      "collisions": 1502
+    },
+    {
+      "severity": "Serious",
+      "collisions": 23567
+    },
+    {
+      "severity": "Slight",
+      "collisions": 75858
+    }
+  ],
+  "q1_severity_by_weather": [
+    {
+      "weather": "Fine + high winds",
+      "collisions": 935,
+      "severe": 280,
+      "severe_pct": 29.95
+    },
+    {
+      "weather": "Fog or mist",
+      "collisions": 474,
+      "severe": 140,
+      "severe_pct": 29.54
+    },
+    {
+      "weather": "Raining + high winds",
+      "collisions": 1125,
+      "severe": 318,
+      "severe_pct": 28.27
+    },
+    {
+      "weather": "Snowing + high winds",
+      "collisions": 25,
+      "severe": 7,
+      "severe_pct": 28.0
+    },
+    {
+      "weather": "Fine no high winds",
+      "collisions": 79601,
+      "severe": 20221,
+      "severe_pct": 25.4
+    },
+    {
+      "weather": "Snowing no high winds",
+      "collisions": 242,
+      "severe": 61,
+      "severe_pct": 25.21
+    },
+    {
+      "weather": "Raining no high winds",
+      "collisions": 12328,
+      "severe": 3013,
+      "severe_pct": 24.44
+    },
+    {
+      "weather": "Other",
+      "collisions": 3052,
+      "severe": 679,
+      "severe_pct": 22.25
+    },
+    {
+      "weather": "Unknown",
+      "collisions": 3145,
+      "severe": 350,
+      "severe_pct": 11.13
+    }
+  ],
+  "q2_road_type_casualties": [
+    {
+      "road_type": "Dual carriageway",
+      "collisions": 14671,
+      "avg_casualties": 1.385,
+      "total_casualties": 20324
+    },
+    {
+      "road_type": "Slip road",
+      "collisions": 1642,
+      "avg_casualties": 1.31,
+      "total_casualties": 2151
+    },
+    {
+      "road_type": "Single carriageway",
+      "collisions": 73618,
+      "avg_casualties": 1.265,
+      "total_casualties": 93099
+    },
+    {
+      "road_type": "Roundabout",
+      "collisions": 6204,
+      "avg_casualties": 1.201,
+      "total_casualties": 7454
+    },
+    {
+      "road_type": "One way street",
+      "collisions": 2224,
+      "avg_casualties": 1.119,
+      "total_casualties": 2489
+    },
+    {
+      "road_type": "Unknown",
+      "collisions": 2568,
+      "avg_casualties": 1.073,
+      "total_casualties": 2755
+    }
+  ],
+  "q3_speed_limit_severity": {
+    "rows": [
+      {
+        "speed_limit": 20,
+        "collisions": 18881,
+        "avg_severity": 2.785,
+        "severe_pct": 20.94
+      },
+      {
+        "speed_limit": 30,
+        "collisions": 50260,
+        "avg_severity": 2.76,
+        "severe_pct": 23.14
+      },
+      {
+        "speed_limit": 40,
+        "collisions": 8949,
+        "avg_severity": 2.716,
+        "severe_pct": 26.57
+      },
+      {
+        "speed_limit": 50,
+        "collisions": 4678,
+        "avg_severity": 2.692,
+        "severe_pct": 27.85
+      },
+      {
+        "speed_limit": 60,
+        "collisions": 12709,
+        "avg_severity": 2.618,
+        "severe_pct": 34.54
+      },
+      {
+        "speed_limit": 70,
+        "collisions": 5450,
+        "avg_severity": 2.704,
+        "severe_pct": 25.96
+      }
+    ],
+    "pearson_correlation": -0.7849902695608169
+  },
+  "q4_peak_times": {
+    "by_day": [
+      {
+        "day": "Friday",
+        "collisions": 16444
+      },
+      {
+        "day": "Thursday",
+        "collisions": 15461
+      },
+      {
+        "day": "Wednesday",
+        "collisions": 14915
+      },
+      {
+        "day": "Tuesday",
+        "collisions": 14897
+      },
+      {
+        "day": "Monday",
+        "collisions": 14051
+      },
+      {
+        "day": "Saturday",
+        "collisions": 13771
+      },
+      {
+        "day": "Sunday",
+        "collisions": 11388
+      }
+    ],
+    "by_hour": [
+      {
+        "hour": 0,
+        "collisions": 1646
+      },
+      {
+        "hour": 1,
+        "collisions": 1064
+      },
+      {
+        "hour": 2,
+        "collisions": 774
+      },
+      {
+        "hour": 3,
+        "collisions": 642
+      },
+      {
+        "hour": 4,
+        "collisions": 590
+      },
+      {
+        "hour": 5,
+        "collisions": 940
+      },
+      {
+        "hour": 6,
+        "collisions": 1976
+      },
+      {
+        "hour": 7,
+        "collisions": 4061
+      },
+      {
+        "hour": 8,
+        "collisions": 6603
+      },
+      {
+        "hour": 9,
+        "collisions": 4458
+      },
+      {
+        "hour": 10,
+        "collisions": 4421
+      },
+      {
+        "hour": 11,
+        "collisions": 5121
+      },
+      {
+        "hour": 12,
+        "collisions": 5661
+      },
+      {
+        "hour": 13,
+        "collisions": 5942
+      },
+      {
+        "hour": 14,
+        "collisions": 6435
+      },
+      {
+        "hour": 15,
+        "collisions": 8328
+      },
+      {
+        "hour": 16,
+        "collisions": 8487
+      },
+      {
+        "hour": 17,
+        "collisions": 8784
+      },
+      {
+        "hour": 18,
+        "collisions": 7159
+      },
+      {
+        "hour": 19,
+        "collisions": 5476
+      },
+      {
+        "hour": 20,
+        "collisions": 3872
+      },
+      {
+        "hour": 21,
+        "collisions": 3383
+      },
+      {
+        "hour": 22,
+        "collisions": 2899
+      },
+      {
+        "hour": 23,
+        "collisions": 2205
+      }
+    ],
+    "top_combinations": [
+      {
+        "day": "Friday",
+        "hour": 15,
+        "collisions": 1522
+      },
+      {
+        "day": "Thursday",
+        "hour": 17,
+        "collisions": 1482
+      },
+      {
+        "day": "Wednesday",
+        "hour": 17,
+        "collisions": 1456
+      },
+      {
+        "day": "Friday",
+        "hour": 17,
+        "collisions": 1431
+      },
+      {
+        "day": "Friday",
+        "hour": 16,
+        "collisions": 1427
+      },
+      {
+        "day": "Thursday",
+        "hour": 16,
+        "collisions": 1388
+      },
+      {
+        "day": "Tuesday",
+        "hour": 17,
+        "collisions": 1380
+      },
+      {
+        "day": "Tuesday",
+        "hour": 16,
+        "collisions": 1365
+      },
+      {
+        "day": "Wednesday",
+        "hour": 15,
+        "collisions": 1348
+      },
+      {
+        "day": "Tuesday",
+        "hour": 15,
+        "collisions": 1305
+      }
+    ]
+  }
+}

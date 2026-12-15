@@ -1,0 +1,4 @@
+2026-12-13 02:19:48,128 INFO Loaded 100927 rows from stats19_2024.csv
+2026-12-13 02:20:00,261 INFO Cleaning complete: 100927 accepted, 0 rejected
+2026-12-13 02:20:01,903 INFO Database built with 100927 collisions
+2026-12-13 02:20:03,174 INFO Outputs written to results

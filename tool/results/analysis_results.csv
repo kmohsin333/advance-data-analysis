@@ -1,0 +1,5 @@
+question,answer,value,detail
+Q1: severity by weather,Fine + high winds,29.95,Highest share of fatal or serious collisions
+Q2: road type by casualty rate,Dual carriageway,1.385,Average casualties per collision
+Q3: speed limit vs severity,correlation,-0.785,Pearson correlation of speed limit with severity code
+Q4: busiest day and hour,Friday at 15:00,1522,Most collisions in one day/hour combination
