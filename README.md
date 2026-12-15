@@ -8,7 +8,6 @@ Student: Mohsin Abdullah Khan (S-12-00028280)
 - `02-design-document.docx` — design and test plan (LO2)
 - `03-solution-development.docx` — implementation, testing and evaluation (LO3/LO4)
 - `mohsin data analysis presentataion.pptx` — 13 slides with speaker notes (actual slide deck)
-- `04-presentation.docx` — slide script and speaker notes
 
 ## Data supplied as Annexe A
 
@@ -29,7 +28,7 @@ Licence: Open Government Licence v3.0
 
 ## Version control
 
-The complete code base is committed at https://github.com/kmohsin333/advance-data-analysis (commit `756c8e6`).
+The complete code base and its commit history are at https://github.com/kmohsin333/advance-data-analysis.
 
 ## Run
 
