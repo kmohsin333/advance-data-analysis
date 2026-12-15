@@ -1,0 +1,159 @@
+================================================================
+ ROAD COLLISION ANALYSIS - RESULTS REPORT
+================================================================
+Source: DfT STATS19 road collisions 2024 (data.gov.uk, Open Government Licence)
+Annexe A: stats19_2024.csv
+Generated: 2026-12-13
+Rows read: 100927 | Accepted: 100927
+
+1. DATA QUALITY
+---------------
+  Exact duplicate rows removed .... 0
+  Duplicate collision indexes .... 0
+  Invalid dates / times .......... 0 / 0
+  Imputed speed / casualties / vehicles ... 3 / 0 / 0
+  Rows with unknown categories ... 6
+  Speed outliers flagged ........ 0
+
+2. DESCRIPTIVE STATISTICS
+------------------------
+  Collisions: 100927 | Dates: 2024-01-01 to 2024-12-31
+  Mean casualties per collision: 1.271
+  Mean severity code (1 fatal, 2 serious, 3 slight): 2.737
+  Mean speed limit: 35.88 mph
+severity  collisions
+--------  ----------
+Fatal     1502      
+Serious   23567     
+Slight    75858     
+
+Q1 - Accident severity by weather condition
+------------------------------------------
+  Severe = fatal or serious collision.
+weather                collisions  severe  severe %
+---------------------  ----------  ------  --------
+Fine + high winds      935         280     29.95   
+Fog or mist            474         140     29.54   
+Raining + high winds   1125        318     28.27   
+Snowing + high winds   25          7       28.0    
+Fine no high winds     79601       20221   25.4    
+Snowing no high winds  242         61      25.21   
+Raining no high winds  12328       3013    24.44   
+Other                  3052        679     22.25   
+Unknown                3145        350     11.13   
+
+  Percentage of severe collisions by weather (%)
+------------------------------------------------
+  Fine + high winds     | ########################################     29.95%
+  Fog or mist           | #######################################      29.54%
+  Raining + high winds  | ######################################       28.27%
+  Snowing + high winds  | #####################################        28.00%
+  Fine no high winds    | ##################################           25.40%
+  Snowing no high winds | ##################################           25.21%
+  Raining no high winds | #################################            24.44%
+  Other                 | ##############################               22.25%
+  Unknown               | ###############                              11.13%
+
+Q2 - Road types ranked by average casualties per collision
+-------------------------------------------------------------
+road type           collisions  avg casualties  total casualties
+------------------  ----------  --------------  ----------------
+Dual carriageway    14671       1.385           20324           
+Slip road           1642        1.31            2151            
+Single carriageway  73618       1.265           93099           
+Roundabout          6204        1.201           7454            
+One way street      2224        1.119           2489            
+Unknown             2568        1.073           2755            
+
+  Average casualties per collision
+----------------------------------
+  Dual carriageway   | ########################################      1.39
+  Slip road          | ######################################        1.31
+  Single carriageway | #####################################         1.26
+  Roundabout         | ###################################           1.20
+  One way street     | ################################              1.12
+  Unknown            | ###############################               1.07
+
+Q3 - Speed limit and accident severity
+--------------------------------------
+speed limit  collisions  avg severity  severe %
+-----------  ----------  ------------  --------
+20           18881       2.785         20.94   
+30           50260       2.76          23.14   
+40           8949        2.716         26.57   
+50           4678        2.692         27.85   
+60           12709       2.618         34.54   
+70           5450        2.704         25.96   
+  Pearson correlation (speed limit vs severity code): -0.7850
+  Note: a lower severity code means a more serious collision.
+
+  Severe collisions by speed limit (%)
+--------------------------------------
+  20 | ########################                     20.94%
+  30 | ###########################                  23.14%
+  40 | ###############################              26.57%
+  50 | ################################             27.85%
+  60 | ########################################     34.54%
+  70 | ##############################               25.96%
+
+Q4 - Peak times and days
+------------------------
+day        collisions
+---------  ----------
+Friday     16444     
+Thursday   15461     
+Wednesday  14915     
+Tuesday    14897     
+Monday     14051     
+Saturday   13771     
+Sunday     11388     
+
+  Collisions by day of week
+---------------------------
+  Friday    | ########################################  16444.00
+  Thursday  | ######################################    15461.00
+  Wednesday | ####################################      14915.00
+  Tuesday   | ####################################      14897.00
+  Monday    | ##################################        14051.00
+  Saturday  | #################################         13771.00
+  Sunday    | ############################              11388.00
+hour  collisions
+----  ----------
+0     1646      
+1     1064      
+2     774       
+3     642       
+4     590       
+5     940       
+6     1976      
+7     4061      
+8     6603      
+9     4458      
+10    4421      
+11    5121      
+12    5661      
+13    5942      
+14    6435      
+15    8328      
+16    8487      
+17    8784      
+18    7159      
+19    5476      
+20    3872      
+21    3383      
+22    2899      
+23    2205      
+
+  Busiest day/hour combinations:
+day        hour  collisions
+---------  ----  ----------
+Friday     15    1522      
+Thursday   17    1482      
+Wednesday  17    1456      
+Friday     17    1431      
+Friday     16    1427      
+Thursday   16    1388      
+Tuesday    17    1380      
+Tuesday    16    1365      
+Wednesday  15    1348      
+Tuesday    15    1305      
